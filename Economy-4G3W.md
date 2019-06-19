@@ -5,7 +5,7 @@ https://sites.google.com/site/economie4g3w/![](https://3.bp.blogspot.com/-eQlEHN
 Datevaluation is the economique gesture [WUW The Webcash Universocial Web](www.wuwcash.org), by shifting the money asset from credit asset into digital property asset.
 
 Interested persons to act in Economy 4G3W, have to ask for registration at the general ledger of The Webcash Universocial Web in order to get :
-a)the code to download at Google Play Store the app Personal Saving Helper in simulation version for datevaluation ability 
+a)the code to download at Google Play Store the app Personal Saving Helper in simulation version for ``[Datevaluation as an investment substitute](https://research.stlouisfed.org/dashboard/6190)`` 
  and a draft of the smart contract coming with the real version;
 b)the code to download at Google Play Store the app Personal Saving Helper in real version for the money datevaluation use.
 c)the user get "datevalors" quality and receives the two apps for free and the service of the combinated action of WUW The Webcash Universocial Web + Google S The money cloud platform :+ wuwcash.org for sequential registration for datevalors quality, codes for apps, accounting registered properties created by datevalors' gestures by datevaluation ;
