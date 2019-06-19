@@ -2,7 +2,7 @@ Welcome to the Economy-4G3W wiki!
 
 https://sites.google.com/site/economie4g3w/![](https://3.bp.blogspot.com/-eQlEHN9xi2s/UnYCc1qN4WI/AAAAAAAAEtM/vS-VEh-RNWs/s1600/Datevaluation+practice+in+digital+economy+4G3W+11022013.png)
 
-Datevaluation is the economique gesture able to create `personalized digital savings, by shifting the money asset from credit asset into digital property asset.
+Datevaluation is the economique gesture [WUW The Webcash Universocial Web](www.wuwcash.org), by shifting the money asset from credit asset into digital property asset.
 
 Interested persons to act in Economy 4G3W, have to ask for registration at the general ledger of The Webcash Universocial Web in order to get :
 a)the code to download at Google Play Store the app Personal Saving Helper in simulation version for datevaluation ability 
